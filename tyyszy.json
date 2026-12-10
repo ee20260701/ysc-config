@@ -1,0 +1,13 @@
+﻿{
+    "sites": [
+        {
+            "key": "tyyszy",
+            "name": "天涯影视资源",
+            "type": 1,
+            "api": "https://tyyszyapi.com/api.php/provide/vod/",
+            "playUrl": "",
+            "searchable": 1,
+            "quickSearch": 1
+        }
+    ]
+}
